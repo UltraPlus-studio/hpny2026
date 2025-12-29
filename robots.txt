@@ -1,0 +1,21 @@
+# robots.txt for Happy New Year 2026 Website
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://hpny2026.online/sitemap.xml
+
+# Allow all search engines to crawl
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
